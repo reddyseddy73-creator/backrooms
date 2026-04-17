@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-padding: 50px;
+    scroll-behavior: smooth;
+}
+:root {
+    --дур: #1d1d1d;
+    --силки: #7a7a7a;
+
+}
+body {
+    font-family: "DM Sans", sans-serif; 
+    width: 100%;
+    min-height: 3000px;
+    background: url('../img/фон.jpg');
+}
+
+
+#header {
+    background: var(--дур);
+    width: 100%;
+    padding-block: 13px;
+}
+
+.header-container, .hero__container, .контейнер {
+    max-width: 100%;
+    margin-inline: auto;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 30px;
+}
+
+.ulчики {
+    display: flex;
+    list-style: none;
+    gap: 49px;
+    position:relative;
+    right: 53px;
+}
+
+
+.ulчики {
+    font-family: "Sofia Sans Semi Condensed";
+    font-weight: 500;
+    letter-spacing: 0,5px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 17px;
+    color: var(--силки); 
+}
+
+.ulкрутой a {
+    color: #ffffff;
+    font-weight: 500;
+    border-bottom: 2px solid #bd7840;
+    padding-bottom: 7px;
+}
+
+.ul a:hover {
+    color: #ffffff;
+    transition: color 0.5s;
+    font-family: "Sofia Sans Semi Condensed";
+}
+
+#logo {
+    color: #f1f1f1;
+    font-family: "Bitcount Grid Single";
+    font-size: 35px;
+    text-shadow: 20px 20px 40px rgba(0, 0, 0, 0.5);
+    cursor: pointer; 
+}
+
+#but {
+    background: #ff7605;
+    color: var(--дур);
+    font-family: "Saira Stencil"; 
+    padding: 8px 19px;
+    border-radius: 15px;
+    border-color: #ff7605;
+    border: 2px solid #ff7605; 
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer; 
+}
+#but:hover {
+    background: #1a002c;
+    color: #ffffff;
+    border-color: #1a002c;
+    transition: 0.3s;
+    font-family: "DM Sans", sans-serif;
+    padding: 10px 20px;
+}
+
+.hero {
+    padding-block: 13px;
+}
+
+.hero__container {
+    height: 760px;
+    position: relative;
+}
+
+.херой {
+    position: absolute;
+    right: 390px; 
+    bottom: -30px;
+}
+
+#heroтитле {
+    font-family: "Bebas Neue";
+    color: #ffffff;
+    letter-spacing: 4px;
+    line-height: 77px;
+    font-size: 100px;
+    position: absolute;
+    left: 280px;
+    top: 160px;
+    text-shadow: 2px 2px 6px #1d1d1d, 0 0 3px #fff;
+}
+.чт1 {
+    font-family: "DM Sans", sans-serif;
+    color: #ffffff;
+    font-size: 29px;
+    width: 700px;
+    position: absolute;
+    top: 270px;
+    left: 350px;
+    text-shadow: 0px 0px 6px #1d1d1d, 0px 2px 3px #1d1d1d;
+    -webkit-text-stroke: 0.2px #1d1d1d;
+    text-align: center;
+}
+.геройкнопка {
+    background: #ff0550;
+    color: #ffffff;
+    font-family: "Bebas Neue"; 
+    font-style: italic;
+    letter-spacing: 2px;
+    padding: 8px 26px;
+    border-radius: 30px;
+    border-color: #ff0550;
+    border: 2px solid #ff0550; 
+    font-size: 60px;
+    font-weight: 400;
+    cursor: pointer; 
+    position: absolute;
+    top: 480px;
+    left: 500px;
+    text-shadow: 2px 2px 10px black; 
+}
+.геройкнопка:hover {
+    background: #1a002ce1;
+    color: #ffffff;
+    border-color: #1a002ce1;  
+    transition: 0.3s;
+    font-family: "Bebas Neue";
+    font-style: italic;
+    padding: 8px 26px;   
+}
+.чтт {
+    font-family: "DM Sans", sans-serif;
+    color: #ffffff;
+    font-size: 29px;
+    font-style: italic;
+    width: 700px;
+    position: absolute;
+    top: 380px;
+    left: 600px;
+    text-shadow: 0px 0px 6px #1d1d1d, 0px 2px 3px #1d1d1d;
+    -webkit-text-stroke: 0.2px #1d1d1d;
+    opacity: 0.5;
+}
+
+.стрелка {
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    top: 490px;
+    left: 750px;
+    align-items: center;
+    justify-items: center;
+    border: 1px solid #ffffff00;
+    cursor: pointer;
+    border-radius: 50px;
+}
+
+.hero__content {
+    max-width: 423px;
+    padding-block: 92px;
+}
+
+.features {
+    padding-block: 96px;
+    display: column;
+    align-items: center;
+}
+
+.пися {
+    position: absolute;
+    left: 300px;
+}
+
+.мпися {
+    font-size: 84px;
+    font-family: "Sofia Sans Semi Condensed";
+    color: #f1f1f1;
+    position: absolute;
+    left: 940px;
+    top: 1180px;
+    text-shadow: 2px 2px 30px #1d1d1d;
+}
+.попа {
+    color: #ffffff;
+    font-size: 24px;
+    width: 700px;
+    position: absolute;
+    left: 880px;
+    top: 1280px;
+    text-align: center;
+    background: #1d1d1d;
+    border-radius: 10px;
+    height: 240px
+}
+.пипа {
+    color: rgb(132, 132, 255);
+    font-size: 40px;
+    position: absolute;
+    left: 1140px;
+    top: 1430px;
+    text-shadow: 0px 0px 5px #1d1d1d;
+    font-family: "Sofia Sans Semi Condensed";
+}
+.пипа:hover {
+    color: rgb(194, 194, 255);
+    transition: 0.3s;
+    text-decoration: underline 1px;
+}
+.laast {
+    color: #f1f1f1;
+    letter-spacing: 1px;
+    font-size: 100px;
+    position: absolute;
+    top: 2150px;
+    left: 550px;
+    text-shadow: 2px 2px 30px #1d1d1d;
+    background: #ff0550bd;
+    border-radius: 15px;
+}

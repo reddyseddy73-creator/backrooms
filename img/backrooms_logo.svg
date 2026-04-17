@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1300" height="360" viewBox="0 0 1300 360">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        font-size: 30.48px;
+        font-family: "VCR OSD Mono RUS+VHS icons";
+      }
+
+      .cls-2 {
+        filter: url(#filter);
+        fill: #fff;
+      }
+    </style>
+    <filter id="filter" x="4" y="25" width="1291" height="288" filterUnits="userSpaceOnUse">
+      <feGaussianBlur result="blur" stdDeviation="4.333" in="SourceAlpha"/>
+      <feComposite result="composite"/>
+      <feComposite result="composite-2"/>
+      <feComposite result="composite-3"/>
+      <feFlood result="flood" flood-color="#fff" flood-opacity="0.14"/>
+      <feComposite result="composite-4" operator="in" in2="composite-3"/>
+      <feBlend result="blend" in2="SourceGraphic"/>
+      <feBlend result="blend-2" in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <text id="BACKROOMS" class="cls-1" transform="translate(6.067 329.899) scale(8.015 12.602)">BACKROOMS</text>
+  <text id="BACKROOMS-2" data-name="BACKROOMS" class="cls-2" transform="translate(5.067 318.898) scale(8.015 12.602)">BACKROOMS</text>
+</svg>
